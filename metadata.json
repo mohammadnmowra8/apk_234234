@@ -1,0 +1,6 @@
+{
+  "name": "MohCode",
+  "description": "A premium developer hub and admin control center featuring news, downloadables, and social updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
